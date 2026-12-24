@@ -1,0 +1,7 @@
+# Tools for TV boxes, see https://github.com/RayTrunk/cloudkey-apt
+Types: deb
+URIs: https://raytrunk.github.io/cloudkey-apt
+Suites: trixie
+Components: main
+Architectures: arm64
+Signed-By: /usr/share/keyrings/cloudkey-archive-keyring.pgp

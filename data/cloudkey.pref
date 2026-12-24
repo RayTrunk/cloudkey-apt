@@ -1,0 +1,8 @@
+# This repository may only provide its own packages, never replace one of Debian.
+Package: cloudkey*
+Pin: release o=cloudkey-linux
+Pin-Priority: 500
+
+Package: *
+Pin: release o=cloudkey-linux
+Pin-Priority: -1

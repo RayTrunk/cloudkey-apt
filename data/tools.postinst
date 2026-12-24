@@ -1,0 +1,15 @@
+#!/bin/sh
+set -e
+[ "$1" = configure ] || exit 0
+[ ! -d /run/systemd/system ] || systemctl daemon-reload
+for unit in cloudkey-display cloudkey-audio; do
+	new=/run/cloudkey-tools/$unit
+	if [ -e /etc/systemd/system/$unit.service ]; then
+		[ ! -e $new ] || systemctl enable $unit.service
+		if [ -d /run/systemd/system ]; then
+			if [ -e $new ]; then systemctl start $unit.service; else systemctl try-restart $unit.service; fi ||
+				echo "$unit does not run, see: systemctl status $unit" >&2
+		fi
+	fi
+	rm -f $new
+done

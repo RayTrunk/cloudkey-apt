@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+# The commands differ between the boxes, and the eMMC installer of another box can make this one unbootable.
+# In a chroot without a device tree, as when an image is built, there is nothing to check.
+BOX=/proc/device-tree/compatible
+if [ -r $BOX ] && ! tr '\0' '\n' < $BOX | grep -qxF '@COMPATIBLE@'; then
+	echo "$DPKG_MAINTSCRIPT_PACKAGE is only for the @NAME@, this is: $(tr -d '\0' < /proc/device-tree/model)" >&2
+	exit 1
+fi
+# Services that are new here are enabled by the postinst, others stay as the user has set them.
+mkdir -p /run/cloudkey-tools
+for unit in cloudkey-display cloudkey-audio; do
+	[ -e /etc/systemd/system/$unit.service ] || : > /run/cloudkey-tools/$unit
+done
