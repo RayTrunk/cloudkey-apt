@@ -8,7 +8,7 @@ of it**, it still comes with the releases of the box (`cloudkey-update`).
 | `cloudkey-media` | TV interface: live TV, YouTube, radio, news and weather |
 | `cloudkey-mpv` | ffmpeg and mpv with hardware video decoding, in `/opt/cloudkey-media` |
 | `cloudkey-tools-x88pro13` | `cloudkey-*` commands for the [X88 Pro 13](https://github.com/RayTrunk/cloudkey-linux-x88PRO13) |
-| `cloudkey-tools-essentiale2` | the same for the [BuzzTV Essential E2](https://github.com/RayTrunk/cloudkey-linux-buzztvEssentialE2) |
+| `cloudkey-tools-essentiale2` | the same for the [BuzzTV Essential E2](https://github.com/RayTrunk/cloudkey-linux-buzztvEssentialE2); not in the repository yet |
 | `cloudkey-tools-x96h` | the same for the [X96H](https://github.com/RayTrunk/cloudkey-linux-x96H) |
 | `cloudkey-splash` | logo while the box starts |
 | `cloudkey-archive-keyring` | address and signing key of this repository |
@@ -16,6 +16,8 @@ of it**, it still comes with the releases of the box (`cloudkey-update`).
 The commands differ between the boxes. A tools package refuses to be installed on another box.
 
 ## Use on a box
+
+The newest images of the X96H and the X88 Pro 13 already know this repository; there the first two commands are not needed.
 
 ```sh
 curl -fLO https://raytrunk.github.io/cloudkey-apt/cloudkey-archive-keyring.deb
