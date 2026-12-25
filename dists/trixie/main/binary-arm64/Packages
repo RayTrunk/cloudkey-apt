@@ -136,6 +136,29 @@ Description: cloudkey-linux logo while a TV box starts
  Draws the logo on the framebuffer as soon as the kernel has found the
  screen, until the login prompt or the TV interface appears.
 
+Package: cloudkey-tools-essentiale2
+Architecture: all
+Version: 1.3
+Priority: optional
+Section: admin
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 104
+Provides: cloudkey-tools
+Depends: bash, whiptail
+Conflicts: cloudkey-tools
+Replaces: cloudkey-tools
+Filename: pool/cloudkey-tools-essentiale2_1.3_all.deb
+Size: 18476
+MD5sum: 12daaf84af0c7f8efe78c294421b4f20
+SHA1: 8113da1c24e320df0b7bb74578854994ba426a34
+SHA256: 3e477b5ba2229d3232ea054694175911925dba0dacfe7fc2ff9d0890c76e924f
+SHA512: 7912802ba845b715741bcc079768d8e90f1a27e79f647f78dadd56e69e4bba4bfb9ee1e863f504dfe003ddd4ac4d7aca065de34bdbb2e13335d5fcd6275eed26
+Homepage: https://github.com/RayTrunk/cloudkey-linux-buzztvEssentialE2
+Description: Tools for the TV box BuzzTV Essential E2 with Debian
+ The cloudkey-* commands for settings, WiFi, Bluetooth and more, as in the
+ image of the project. The kernel is not part of this package, it is
+ updated with cloudkey-update.
+
 Package: cloudkey-tools-x88pro13
 Architecture: all
 Version: 1.2

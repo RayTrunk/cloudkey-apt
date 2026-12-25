@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Fri, 25 Dec 2026 13:46:43 +0000
+Date: Fri, 25 Dec 2026 15:48:51 +0000
 Label: cloudkey-linux
 Origin: cloudkey-linux
 Suite: trixie
 MD5Sum:
- 21ac1d2b77f6a0c6b4c76b18a58d1e46             9039 main/binary-arm64/Packages
- ad07d68ce3ef9a1ce10365829c621542             2848 main/binary-arm64/Packages.xz
+ dd7dcc7d539030a92c631e396e5120d0            10004 main/binary-arm64/Packages
+ d3495a0fd63cf73b65cdd1ea7662cbf5             3044 main/binary-arm64/Packages.xz
 SHA1:
- 1b685e15677acfadd5fcd645c52322a0f9203bfd             9039 main/binary-arm64/Packages
- 7611e89a7255994378475eac4be9e60c1756a538             2848 main/binary-arm64/Packages.xz
+ 6301803518bbee46d17ef0f011fd84297150f6c1            10004 main/binary-arm64/Packages
+ 42041bb1dbc8981470d1dc7fe57036291863a40c             3044 main/binary-arm64/Packages.xz
 SHA256:
- ed432797ee33d403498d522a04409a104d92d4474623d91c2f267fda500a8df0             9039 main/binary-arm64/Packages
- cbf66dba6006aa35b4e1daaa8cf32436444278c442ea1866903f683fea328483             2848 main/binary-arm64/Packages.xz
+ 95bebc96e4d48e084de92cb716f965b064946b3c6361953c332f02579afe5068            10004 main/binary-arm64/Packages
+ 215cca26e6f443f8e27e0c77d677cfccbc5e7eaa2a1e90f4090695db5c0fc522             3044 main/binary-arm64/Packages.xz
 SHA512:
- 4e229b2e9a2b6c0857bd928079d72a56e0b4576ae3fa739f6a56b97f05d5ba9c04f14aff1128303c121f12e5e03ee0bb652906ab1691479a6f2c05da71c8e632             9039 main/binary-arm64/Packages
- 647a25189c57bea6e5a6b5e2daeb734cf9e213f348c07c898b05af24e3156f463e50439387d1323e1824cf01c8c310e59cfdee154f69fb33cdfa24c451e82f7d             2848 main/binary-arm64/Packages.xz
+ 579549d13384a37df3079b1edbe0a38b5d7e29036485a1af169b3e1fcfe1b27a92b96080b872dfc61293567d37deda2b8d87703504f84dd1d4bf68993186e206            10004 main/binary-arm64/Packages
+ c5866f41256063265d442b441ceb6f55b6fa5a6248aed024cf66345e2b9fc20d3f845ca10331320fb697957bc2d9435d1252f76d5e4db42a92c815cec180e8fe             3044 main/binary-arm64/Packages.xz
