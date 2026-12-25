@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Thu, 24 Dec 2026 23:39:19 +0000
+Date: Fri, 25 Dec 2026 01:17:02 +0000
 Label: cloudkey-linux
 Origin: cloudkey-linux
 Suite: trixie
 MD5Sum:
- 44cc34ba51272a709ce8e15872a69419             5645 main/binary-arm64/Packages
- 2eba19b5880f2d71f1a2ff000128d147             2360 main/binary-arm64/Packages.xz
+ a28e5c288bbbc0d79583248ebac88fe7             7820 main/binary-arm64/Packages
+ 72b272d73ecb3ea80c978dbb60c73168             2692 main/binary-arm64/Packages.xz
 SHA1:
- 742f3033dd69132123cb678a0a8ad4486ce1a778             5645 main/binary-arm64/Packages
- beb089f958f9657e7cb56936f67c74025ddebcc9             2360 main/binary-arm64/Packages.xz
+ 615d473d0fff0b793cb333e825a9a41ce3ca6d12             7820 main/binary-arm64/Packages
+ b9381a52e6880031123c6ee61f80ac28581d0d10             2692 main/binary-arm64/Packages.xz
 SHA256:
- 63363b2f966b5cd46ab2afccee9b405fa8a6bfee50128da3c73a6ed237e48280             5645 main/binary-arm64/Packages
- 7a66aad67a677525c8476312d322b6d1b20aa7fc8ab28bbbe13f9d91c6b0d8a4             2360 main/binary-arm64/Packages.xz
+ 9959cf17d615e88fceb055e8b2cd1ff24cb5c691fad8f0dfdf747642fe17de15             7820 main/binary-arm64/Packages
+ abaf5665e270a78bd025a284d52de94539f7cb958296f840ef4f009f212e425d             2692 main/binary-arm64/Packages.xz
 SHA512:
- 265645c1aada89a61705cd66f5a998bfb96b2c78c772e595b3cdc70c190c4b7660d50be4c91f0972e0b6fd1f23741f812e3e6d7f200b86d48cf472bf6901daec             5645 main/binary-arm64/Packages
- d2e03f9ededfb37008cd7cdd04e3f72ad0623220b7c965adac4794c2846e5ac47cc1a969251d98fa58e78a25819924b9ed477d6d4a72a4cf80a14e5131b9cb2f             2360 main/binary-arm64/Packages.xz
+ c8d443372dfb6c38c2e9c7f03c209ad139b00383e568a09ef0add681138d483f13519fa3ab214d45c7e69da30a68ea15661f64c92d18a5a78b23ea97547461eb             7820 main/binary-arm64/Packages
+ 32022a73c940a998f2cabe3dd40dadec11048bf9cf850438ccf8e837313b6d8c33c9bb43fba88f0c8372622def73a1a64c72d8d562edef6c8624ae597e955ee8             2692 main/binary-arm64/Packages.xz

@@ -37,6 +37,27 @@ Description: TV interface for Linux TV boxes
  Home screen with live TV, radio and weather, shown directly on the console.
  Playback uses mpv.
 
+Package: cloudkey-media
+Architecture: arm64
+Version: 0.1.30
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 12448
+Depends: libc6 (>= 2.41), libgcc-s1, alsa-utils, curl, ca-certificates, fonts-open-sans, libegl1, libgles2, libegl-mesa0, libgl1-mesa-dri, libfontconfig1, libfreetype6, libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, seatd, xkb-data
+Recommends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Suggests: cog, gstreamer1.0-alsa, gstreamer1.0-gl, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good
+Filename: pool/cloudkey-media_0.1.30_arm64.deb
+Size: 4728248
+MD5sum: ca19590edbe75208bf923129d4237dfd
+SHA1: ce75db9e8286aa59b564e585433a1b43f0797611
+SHA256: d55b117a52a421fe480da429d1fa9f30923382e2faa59c06c89f92bfc087331b
+SHA512: 17578ecf2c82e34e6af522fa98a260446ff5d5a927c8e5ebe4adfa8fe1382749d5c374f952f61a472eb501a4f2da714d83f064cc8c6d709f5df54ef1ecb29118
+Homepage: https://github.com/RayTrunk/cloudkey-media
+Description: TV interface for Linux TV boxes
+ Home screen with live TV, radio and weather, shown directly on the console.
+ Playback uses mpv.
+
 Package: cloudkey-mpv
 Architecture: arm64
 Version: 0.40.0-1
@@ -51,6 +72,25 @@ MD5sum: b5aa3c93e17ebb54b27407e198c6e465
 SHA1: baf54bed1a363d5cbf3d20cd5ae8644a828d7a72
 SHA256: 5f5cc8237e25fd834ffe1feb20d718ae844ba9a3437293b6edd7c11b09861f57
 SHA512: 70580318762eaf1187cfe872d575a4fa905f8065926b834fc1613608b8ca31c8953b39aba0dff68c14ffb9d295f52710dfbdb85028239942678e4103c35a2678
+Homepage: https://github.com/RayTrunk/cloudkey-linux-x96H
+Description: ffmpeg and mpv with hardware video decoding for TV boxes
+ Built with the V4L2 request API for the video decoders of Allwinner and
+ Rockchip. Installed in /opt/cloudkey-media, beside ffmpeg and mpv of Debian.
+
+Package: cloudkey-mpv
+Architecture: arm64
+Version: 0.40.0-2
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 24076
+Depends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Filename: pool/cloudkey-mpv_0.40.0-2_arm64.deb
+Size: 8470244
+MD5sum: 0d859adaa5c211406e70a159140a1991
+SHA1: bb1d1ce1c0b5c710a21d260044d5f4abf2207421
+SHA256: 4a137aec946988075eebcd2480d7815779462a2152b99cf8588dcf908c29fab4
+SHA512: 939aa14da93ed1bc2a213cea6d1f5770eb415e71ddbdfdd973f4d74b70c577e55280f15cc1829c855379b6f353f601b4c289e6d21888b0433d321c3edefa4239
 Homepage: https://github.com/RayTrunk/cloudkey-linux-x96H
 Description: ffmpeg and mpv with hardware video decoding for TV boxes
  Built with the V4L2 request API for the video decoders of Allwinner and
