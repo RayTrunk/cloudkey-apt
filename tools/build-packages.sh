@@ -42,7 +42,7 @@ pack() {
 }
 new() { PKG=$WORK/pkg/$1; [ ! -d "$PKG" ] || rm -r "$PKG"; mkdir -p "$PKG"; }
 
-tools() {	# DIRECTORY BOARD COMPATIBLE NAME
+tools() {	# DIRECTORY BOARD COMPATIBLE NAME [SERVICE], a service that only this box has
 	local git=(git -c safe.directory='*' -C "$PROJECTS/$1") overlay version file
 	new "cloudkey-tools-$2"
 	[ -z "$("${git[@]}" status --porcelain -- rootfs/overlay)" ] || { echo "ERROR: $1 has uncommitted changes" >&2; exit 1; }
@@ -71,15 +71,17 @@ tools() {	# DIRECTORY BOARD COMPATIBLE NAME
 		 image of the project. The kernel is not part of this package, it is
 		 updated with cloudkey-update.
 	END
-	sed "s/@COMPATIBLE@/$3/; s/@NAME@/$4/" "$SRC/data/tools.preinst" > "$PKG/DEBIAN/preinst"
-	cp "$SRC/data/tools.postinst" "$PKG/DEBIAN/postinst"
-	cp "$SRC/data/tools.postrm" "$PKG/DEBIAN/postrm"
+	local units="cloudkey-display cloudkey-audio"
+	sed "s/@COMPATIBLE@/$3/; s/@NAME@/$4/; s/$units/&${5:+ $5}/" "$SRC/data/tools.preinst" > "$PKG/DEBIAN/preinst"
+	sed "s/$units/&${5:+ $5}/" "$SRC/data/tools.postinst" > "$PKG/DEBIAN/postinst"
+	sed "s/$units/&${5:+ $5}/" "$SRC/data/tools.postrm" > "$PKG/DEBIAN/postrm"
 	chmod 755 "$PKG"/DEBIAN/p*
 	pack
 }
 tools X96H x96h x96,x96h X96H
 tools BUZZTVESSENTIALE2 essentiale2 buzztv,essential-e2 "BuzzTV Essential E2"
 tools X88PRO13 x88pro13 hugsun,x88pro13 "X88 Pro 13"
+tools X88PRO-S905W2 x88pro-s905w2 x88,x88pro-s905w2 "X88 PRO (S905W2)" cloudkey-decoder
 
 new cloudkey-mpv
 if tar -tzf "$MEDIA" | grep -v '^opt/cloudkey-media/'; then echo "ERROR: unexpected files in $MEDIA" >&2; exit 1; fi
