@@ -12,7 +12,7 @@ mkdir -p "$1/debs"
 WORK=$(realpath "$1") PROJECTS=$(realpath "$2") MEDIA=$(realpath "$3")
 SRC=$(realpath "$(dirname "$0")/..")
 URL=$(sed -n 's/^URIs: //p' "$SRC/data/cloudkey.sources")
-MEDIA_VERSION=0.40.0-1	# version of mpv; raise the last number for every new build
+MEDIA_VERSION=0.40.0-2	# version of mpv; raise the last number for every new build
 KEYRING_VERSION=1	# raise it when the key or the files in data/ change
 
 control() {	# NAME VERSION ARCHITECTURE SECTION, then further fields and the description from stdin
