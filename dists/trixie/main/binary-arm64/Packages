@@ -58,6 +58,27 @@ Description: TV interface for Linux TV boxes
  Home screen with live TV, radio and weather, shown directly on the console.
  Playback uses mpv.
 
+Package: cloudkey-media
+Architecture: arm64
+Version: 0.1.31
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 12472
+Depends: libc6 (>= 2.41), libgcc-s1, alsa-utils, curl, ca-certificates, fonts-open-sans, libegl1, libgles2, libegl-mesa0, libgl1-mesa-dri, libfontconfig1, libfreetype6, libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, seatd, xkb-data
+Recommends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Suggests: cog, gstreamer1.0-alsa, gstreamer1.0-gl, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good
+Filename: pool/cloudkey-media_0.1.31_arm64.deb
+Size: 4735508
+MD5sum: 9039c661883a511f1754f1cf33d1b577
+SHA1: 9351d9730817403ae9ca4a8131ece1456b626b7a
+SHA256: 7a060943245484f09e195a4da771a6bcc6bf5078eac5c6111bb3426cc74b99c5
+SHA512: 24701543cbd67303392d16e500f88c54a23373abe4700c0772a2499c5b6708d2ff2c63f4e59b77396fe5536ababfaaef0dc3886e434cbbb88ae1acbc39f72437
+Homepage: https://github.com/RayTrunk/cloudkey-media
+Description: TV interface for Linux TV boxes
+ Home screen with live TV, radio and weather, shown directly on the console.
+ Playback uses mpv.
+
 Package: cloudkey-mpv
 Architecture: arm64
 Version: 0.40.0-1

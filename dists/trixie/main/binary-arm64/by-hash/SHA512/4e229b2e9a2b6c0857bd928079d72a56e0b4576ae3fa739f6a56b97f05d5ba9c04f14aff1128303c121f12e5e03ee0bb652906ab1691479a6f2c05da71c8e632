@@ -1,0 +1,184 @@
+Package: cloudkey-archive-keyring
+Architecture: all
+Version: 1
+Priority: optional
+Section: admin
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 56
+Filename: pool/cloudkey-archive-keyring_1_all.deb
+Size: 2272
+MD5sum: d36111267bed5e7922251746f7245357
+SHA1: c9aa9b0de9e395238b6f93edfc6a12706ca130b3
+SHA256: 608f95e4318ab554da93ac58a1e2887747956097e91ed73a86b5f98a1fbd2fa5
+SHA512: 203d58221607072ea46a0df7763cc3279461ec2f3442d184bff506d57b68413f9870fa7ea57d31b9d77e98f91c0972d7271ddb4e659cadcb0212047724aace72
+Homepage: https://github.com/RayTrunk/cloudkey-apt
+Description: Key and address of the cloudkey-linux package repository
+ Adds https://raytrunk.github.io/cloudkey-apt to the sources of apt.
+ Only packages whose names begin with cloudkey are taken from there.
+
+Package: cloudkey-media
+Architecture: arm64
+Version: 0.1.29
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 12428
+Depends: libc6 (>= 2.41), libgcc-s1, alsa-utils, curl, ca-certificates, fonts-open-sans, libegl1, libgles2, libegl-mesa0, libgl1-mesa-dri, libfontconfig1, libfreetype6, libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, seatd, xkb-data
+Recommends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Suggests: cog, gstreamer1.0-alsa, gstreamer1.0-gl, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good
+Filename: pool/cloudkey-media_0.1.29_arm64.deb
+Size: 4726980
+MD5sum: 652f8fb6bb3c8f9f668e8b0fea975535
+SHA1: 5356a854a0dfa149ce500ebb2d5e4415551adae6
+SHA256: 6626a1df686b518ba4416c42a2223b318c293f7834db1066ec0c80d290c708d5
+SHA512: 0c756cb8ae82a69a0ce078314783e28793fb89be4cc80517856757ece990472b8dc8c8af0a69286d6aa142459ad2edd8075f4d726433c425c297551ec50c3428
+Homepage: https://github.com/RayTrunk/cloudkey-media
+Description: TV interface for Linux TV boxes
+ Home screen with live TV, radio and weather, shown directly on the console.
+ Playback uses mpv.
+
+Package: cloudkey-media
+Architecture: arm64
+Version: 0.1.30
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 12448
+Depends: libc6 (>= 2.41), libgcc-s1, alsa-utils, curl, ca-certificates, fonts-open-sans, libegl1, libgles2, libegl-mesa0, libgl1-mesa-dri, libfontconfig1, libfreetype6, libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, seatd, xkb-data
+Recommends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Suggests: cog, gstreamer1.0-alsa, gstreamer1.0-gl, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good
+Filename: pool/cloudkey-media_0.1.30_arm64.deb
+Size: 4728248
+MD5sum: ca19590edbe75208bf923129d4237dfd
+SHA1: ce75db9e8286aa59b564e585433a1b43f0797611
+SHA256: d55b117a52a421fe480da429d1fa9f30923382e2faa59c06c89f92bfc087331b
+SHA512: 17578ecf2c82e34e6af522fa98a260446ff5d5a927c8e5ebe4adfa8fe1382749d5c374f952f61a472eb501a4f2da714d83f064cc8c6d709f5df54ef1ecb29118
+Homepage: https://github.com/RayTrunk/cloudkey-media
+Description: TV interface for Linux TV boxes
+ Home screen with live TV, radio and weather, shown directly on the console.
+ Playback uses mpv.
+
+Package: cloudkey-media
+Architecture: arm64
+Version: 0.1.31
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 12472
+Depends: libc6 (>= 2.41), libgcc-s1, alsa-utils, curl, ca-certificates, fonts-open-sans, libegl1, libgles2, libegl-mesa0, libgl1-mesa-dri, libfontconfig1, libfreetype6, libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, seatd, xkb-data
+Recommends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Suggests: cog, gstreamer1.0-alsa, gstreamer1.0-gl, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-good
+Filename: pool/cloudkey-media_0.1.31_arm64.deb
+Size: 4735508
+MD5sum: 9039c661883a511f1754f1cf33d1b577
+SHA1: 9351d9730817403ae9ca4a8131ece1456b626b7a
+SHA256: 7a060943245484f09e195a4da771a6bcc6bf5078eac5c6111bb3426cc74b99c5
+SHA512: 24701543cbd67303392d16e500f88c54a23373abe4700c0772a2499c5b6708d2ff2c63f4e59b77396fe5536ababfaaef0dc3886e434cbbb88ae1acbc39f72437
+Homepage: https://github.com/RayTrunk/cloudkey-media
+Description: TV interface for Linux TV boxes
+ Home screen with live TV, radio and weather, shown directly on the console.
+ Playback uses mpv.
+
+Package: cloudkey-mpv
+Architecture: arm64
+Version: 0.40.0-1
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 24076
+Depends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Filename: pool/cloudkey-mpv_0.40.0-1_arm64.deb
+Size: 8474224
+MD5sum: b5aa3c93e17ebb54b27407e198c6e465
+SHA1: baf54bed1a363d5cbf3d20cd5ae8644a828d7a72
+SHA256: 5f5cc8237e25fd834ffe1feb20d718ae844ba9a3437293b6edd7c11b09861f57
+SHA512: 70580318762eaf1187cfe872d575a4fa905f8065926b834fc1613608b8ca31c8953b39aba0dff68c14ffb9d295f52710dfbdb85028239942678e4103c35a2678
+Homepage: https://github.com/RayTrunk/cloudkey-linux-x96H
+Description: ffmpeg and mpv with hardware video decoding for TV boxes
+ Built with the V4L2 request API for the video decoders of Allwinner and
+ Rockchip. Installed in /opt/cloudkey-media, beside ffmpeg and mpv of Debian.
+
+Package: cloudkey-mpv
+Architecture: arm64
+Version: 0.40.0-2
+Priority: optional
+Section: video
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 24076
+Depends: libasound2t64, libass9, libbz2-1.0, libdav1d7, libdisplay-info2, libdrm2, libgnutls30t64, liblua5.2-0, libplacebo349, zlib1g
+Filename: pool/cloudkey-mpv_0.40.0-2_arm64.deb
+Size: 8470244
+MD5sum: 0d859adaa5c211406e70a159140a1991
+SHA1: bb1d1ce1c0b5c710a21d260044d5f4abf2207421
+SHA256: 4a137aec946988075eebcd2480d7815779462a2152b99cf8588dcf908c29fab4
+SHA512: 939aa14da93ed1bc2a213cea6d1f5770eb415e71ddbdfdd973f4d74b70c577e55280f15cc1829c855379b6f353f601b4c289e6d21888b0433d321c3edefa4239
+Homepage: https://github.com/RayTrunk/cloudkey-linux-x96H
+Description: ffmpeg and mpv with hardware video decoding for TV boxes
+ Built with the V4L2 request API for the video decoders of Allwinner and
+ Rockchip. Installed in /opt/cloudkey-media, beside ffmpeg and mpv of Debian.
+
+Package: cloudkey-splash
+Architecture: arm64
+Version: 1.0
+Priority: optional
+Section: admin
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 1240
+Depends: systemd, udev, gzip
+Filename: pool/cloudkey-splash_1.0_arm64.deb
+Size: 755860
+MD5sum: cd2be93638515dd6efd8caa213ef5b75
+SHA1: b53e4f1fb568f1be52ab71b5fec56e1cd87d3206
+SHA256: 0e274e403859761bd3a98731e57f8a2c2dbae72edf545715a567c0b19f7d88ab
+SHA512: 5f76cc2a5ec4e10f361b5de3f68ddce4693bc39008d506798a6ca54a4c2b4b0b2c616689213190013abe61add7c4d58e792d5a5ffca125a711eb4e66af7ed10b
+Homepage: https://github.com/RayTrunk/cloudkey-apt
+Description: cloudkey-linux logo while a TV box starts
+ Draws the logo on the framebuffer as soon as the kernel has found the
+ screen, until the login prompt or the TV interface appears.
+
+Package: cloudkey-tools-x88pro13
+Architecture: all
+Version: 1.2
+Priority: optional
+Section: admin
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 104
+Provides: cloudkey-tools
+Depends: bash, whiptail
+Conflicts: cloudkey-tools
+Replaces: cloudkey-tools
+Filename: pool/cloudkey-tools-x88pro13_1.2_all.deb
+Size: 16456
+MD5sum: 119686d2c9f2ef8c296a539101b3e9bc
+SHA1: fb1c5c9fc7e4fc444eea3d6f496124f6a3d05501
+SHA256: 608126ff7b799560cfc54debfbf644d5976e439f45cfb3f37745bfaacbc556f9
+SHA512: 61488f86b053a7847a5fa905a55cb1f3992c6dacb540f9368b69fd5c2ab5c1bca2adc630d48bd837c6bd4b3d8c03b0141dcdab1c285688e0c32d7ea7ec4ce814
+Homepage: https://github.com/RayTrunk/cloudkey-linux-x88PRO13
+Description: Tools for the TV box X88 Pro 13 with Debian
+ The cloudkey-* commands for settings, WiFi, Bluetooth and more, as in the
+ image of the project. The kernel is not part of this package, it is
+ updated with cloudkey-update.
+
+Package: cloudkey-tools-x96h
+Architecture: all
+Version: 1.2
+Priority: optional
+Section: admin
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 112
+Provides: cloudkey-tools
+Depends: bash, whiptail
+Conflicts: cloudkey-tools
+Replaces: cloudkey-tools
+Filename: pool/cloudkey-tools-x96h_1.2_all.deb
+Size: 18196
+MD5sum: 63adbe0547013eaea271011cb9472e15
+SHA1: 10798291e5e02f721b3fd3c0841d950f8631d536
+SHA256: 9b7d8f44858b38ff505b11dc83e0468898506b51e38624034b85f583f978dac4
+SHA512: 2f4105e1354b67f906b20374642661e0e14e6c882a6bc9d0c524e83363d171f4ccfe02c0c50fd4b80adc6086438b44d4df5adbe7daf0ee51928987f10b78341c
+Homepage: https://github.com/RayTrunk/cloudkey-linux-x96H
+Description: Tools for the TV box X96H with Debian
+ The cloudkey-* commands for settings, WiFi, Bluetooth and more, as in the
+ image of the project. The kernel is not part of this package, it is
+ updated with cloudkey-update.
+
