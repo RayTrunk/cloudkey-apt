@@ -5,27 +5,27 @@ Acquire-By-Hash: yes
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Sat, 26 Dec 2026 15:15:11 +0000
+Date: Sat, 26 Dec 2026 22:47:19 +0000
 Label: cloudkey-linux
 Origin: cloudkey-linux
 Suite: trixie
 MD5Sum:
- 4876136152b0179be155fabe2dacefee            14093 main/binary-arm64/Packages
- 935242408d4324c35174446bd4d9e893             3712 main/binary-arm64/Packages.xz
+ 7420dd57e23e2dfdfe2939a010a84e9c            15357 main/binary-arm64/Packages
+ fb8d8203adcd8bd9120d2ff50b373cec             3884 main/binary-arm64/Packages.xz
 SHA1:
- 2b0e353f4630ed4e1e54a29e28c50ca536aebaa9            14093 main/binary-arm64/Packages
- 4fca9ec8e64f7bb129b0b8a186c2c6ff2d0f74ac             3712 main/binary-arm64/Packages.xz
+ 1f6a39041785328068fca7366c5f69b8015060cf            15357 main/binary-arm64/Packages
+ effe7240bc58ae96c996c2ed7a3512720a791146             3884 main/binary-arm64/Packages.xz
 SHA256:
- e423df517de655b100b483f8c72f3e764c9080968d61c25e11bd0de1fd437f85            14093 main/binary-arm64/Packages
- 660e1519140b558a8e7dceaf934362ea74e22a72c9c3b6a9ead45dbf2f90e251             3712 main/binary-arm64/Packages.xz
+ 1dd4f508a7ce6598c2661db9d24738525f512380e041616fdf9f5a1be2e00494            15357 main/binary-arm64/Packages
+ abcd46d20e6a64c6d9115b506dd0f909fc0b0ef6eaa20bce3e088757654faac2             3884 main/binary-arm64/Packages.xz
 SHA512:
- 25fe390a744604c576f254b867b87537a7af2d498ab0746534b3ce06ca62cea5862c6aa92e26a7fbf0916abde0eb80f83f11cf554670344e704ee5d5ac0bd300            14093 main/binary-arm64/Packages
- 6716ab0cc3103e6145ecdb3c101ccd1238be062a3c59eff638dacce9bfb4c0c66284ad0479d39a314e487ef07ad6e3361d70d019030c2d262cf8cfb7d9569c10             3712 main/binary-arm64/Packages.xz
+ 4d62b7deca7ae5dab7378ef2f1ef1a57c636f9354ffcf78e1626258cf263c07ac711c1744fd722e67369d7cfe731ff0efb6e345a3d2deb475a2ee296b3fe67a9            15357 main/binary-arm64/Packages
+ f341114042486194f5e2f251fbf61ebe0fe0b09f89108546f86b6323e325d8384787e0443394d654ecf124aa2a522a774246bb6bef1f2c81fd9e21a6e3cb1330             3884 main/binary-arm64/Packages.xz
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTGI2JCi4lE6qllwaeH4OAoiJf18wUCay/aYwAKCRCH4OAoiJf1
-8zq2AP9WV/+bZneLIADsSr9Rc65jmLIIWv+lBVmBfO1y9HG5MgD/fxzp+dekbkVm
-Owp1p6MNQZj01d8IEUWOrCKm2Rx+0g8=
-=piXR
+iHUEARYKAB0WIQTGI2JCi4lE6qllwaeH4OAoiJf18wUCazBKAQAKCRCH4OAoiJf1
+8wDnAP4hgYttoR0FzJwelWUqvmLZST6R23ezmaFlp+s1K76SiQEAt2nAFi6u0NcV
+UNZPaZF3Uw8V4mrPF6/LGkxFTsHIAgg=
+=ziBB
 -----END PGP SIGNATURE-----
