@@ -247,6 +247,29 @@ Description: Tools for the TV box X88 PRO (S905W2) with Debian
  image of the project. The kernel is not part of this package, it is
  updated with cloudkey-update.
 
+Package: cloudkey-tools-x88pro-s905w2
+Architecture: all
+Version: 1.7
+Priority: optional
+Section: admin
+Maintainer: RayTrunk <186974450+RayTrunk@users.noreply.github.com>
+Installed-Size: 116
+Provides: cloudkey-tools
+Depends: bash, whiptail
+Conflicts: cloudkey-tools
+Replaces: cloudkey-tools
+Filename: pool/cloudkey-tools-x88pro-s905w2_1.7_all.deb
+Size: 18576
+MD5sum: 4536f1f042db364f2803390227289efa
+SHA1: 7f2485de7e5fc6225677e4ec1477e94bf62e34ef
+SHA256: 0a75299b92208ca873fc8df7a0426dbd037c72ab9b467a80e2b057524f2a9bf6
+SHA512: f676642594bab4282be96c408a994720f26f7b93f6b848c5d7d78f20358787aab9344e6eb31d81cc734e2c31f499ecc9a09a2637561b83dc8de1e1fe0496e478
+Homepage: https://github.com/RayTrunk/cloudkey-linux-x88pro-s905w2
+Description: Tools for the TV box X88 PRO (S905W2) with Debian
+ The cloudkey-* commands for settings, WiFi, Bluetooth and more, as in the
+ image of the project. The kernel is not part of this package, it is
+ updated with cloudkey-update.
+
 Package: cloudkey-tools-x88pro13
 Architecture: all
 Version: 1.2

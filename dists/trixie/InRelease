@@ -5,27 +5,27 @@ Acquire-By-Hash: yes
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Sat, 26 Dec 2026 22:47:19 +0000
+Date: Wed, 30 Dec 2026 19:20:33 +0000
 Label: cloudkey-linux
 Origin: cloudkey-linux
 Suite: trixie
 MD5Sum:
- 7420dd57e23e2dfdfe2939a010a84e9c            15357 main/binary-arm64/Packages
- fb8d8203adcd8bd9120d2ff50b373cec             3884 main/binary-arm64/Packages.xz
+ af24b284813b4da52efd5e0f0a914506            16319 main/binary-arm64/Packages
+ 15d26f01b72bbe0859ca5a5bac90cdd3             4040 main/binary-arm64/Packages.xz
 SHA1:
- 1f6a39041785328068fca7366c5f69b8015060cf            15357 main/binary-arm64/Packages
- effe7240bc58ae96c996c2ed7a3512720a791146             3884 main/binary-arm64/Packages.xz
+ 3f660bc2b490a9cfa923182df0f367636b68013d            16319 main/binary-arm64/Packages
+ 676d90377ee8359d4d9b99ce7ee9cc8ec213e408             4040 main/binary-arm64/Packages.xz
 SHA256:
- 1dd4f508a7ce6598c2661db9d24738525f512380e041616fdf9f5a1be2e00494            15357 main/binary-arm64/Packages
- abcd46d20e6a64c6d9115b506dd0f909fc0b0ef6eaa20bce3e088757654faac2             3884 main/binary-arm64/Packages.xz
+ 5f1a9f96afd1a28578c4268375cd632500ad4eaae699ff5beaf16b05981454ab            16319 main/binary-arm64/Packages
+ 5ff0f3dcbe7e8f9ba420916ff416b03641ec5d1dc5bcf858f6a5abd4dd7b591d             4040 main/binary-arm64/Packages.xz
 SHA512:
- 4d62b7deca7ae5dab7378ef2f1ef1a57c636f9354ffcf78e1626258cf263c07ac711c1744fd722e67369d7cfe731ff0efb6e345a3d2deb475a2ee296b3fe67a9            15357 main/binary-arm64/Packages
- f341114042486194f5e2f251fbf61ebe0fe0b09f89108546f86b6323e325d8384787e0443394d654ecf124aa2a522a774246bb6bef1f2c81fd9e21a6e3cb1330             3884 main/binary-arm64/Packages.xz
+ 464c8eff221080b5d7af73f837db69c0a35409f5fb9a74cdd65ade09be2132a1470dd9daa0d6613d73d8da3a65438ccfcdc9d976df26c8ab82104bef15689332            16319 main/binary-arm64/Packages
+ 616efaeb815bddc3cd749e204d476ab94645f9e312daecd8277f0e8a49c33d19c553f2cd500f79f8276d92ddddbdf16d9ebfe6a76dfecaf8f53ee6f549589b29             4040 main/binary-arm64/Packages.xz
 
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTGI2JCi4lE6qllwaeH4OAoiJf18wUCazBKAQAKCRCH4OAoiJf1
-8wDnAP4hgYttoR0FzJwelWUqvmLZST6R23ezmaFlp+s1K76SiQEAt2nAFi6u0NcV
-UNZPaZF3Uw8V4mrPF6/LGkxFTsHIAgg=
-=ziBB
+iHUEARYKAB0WIQTGI2JCi4lE6qllwaeH4OAoiJf18wUCazV6VwAKCRCH4OAoiJf1
+8zcaAQCubhBWuMYeoFJ3Vc/GIT3UG+LvODn9ad6rweedIsJypwEA64koUJXlfXWQ
+ab4qeaMuKl6ylvCFCrC8qsmDQZbTWAQ=
+=pfoD
 -----END PGP SIGNATURE-----
